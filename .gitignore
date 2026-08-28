@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local environment files (examples are committed)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Supabase local runtime
+.branches/
+.temp/
+supabase/.temp/
+
+# Editors and operating systems
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Codex projectless workspace folders
+outputs/
+work/
+
+# Logs
+*.log
+npm-debug.log*
+

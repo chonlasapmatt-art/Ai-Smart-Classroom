@@ -1,0 +1,7 @@
+apps/web/dist
+apps/web/coverage
+node_modules
+outputs
+work
+package-lock.json
+docs/Smart_Classroom_Master_Spec_v3.0.md
